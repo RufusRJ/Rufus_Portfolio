@@ -3,34 +3,868 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Rufus Ebenezer — Software Engineering, AI/ML &amp; DevOps Portfolio</title>
+    <meta name="description" content="Portfolio of Rufus Nicholas Ebenezer — B.Tech IT (2027) at FCRIT Vashi. Software Engineering, Backend Development, DevOps, Computer Vision, and Multimodal AI.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <header>
-        <h1>Welcome to My Portfolio</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Navigation Header -->
+    <header class="site-header" id="top">
+        <div class="container nav-inner">
+            <a href="#top" class="brand" aria-label="Rufus Ebenezer Home">
+                <span class="brand-mark">RE</span>
+                <span class="brand-text">
+                    <span class="brand-name">Rufus Ebenezer</span>
+                    <span class="brand-sub">SWE · AI/ML · DevOps</span>
+                </span>
+            </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#leadership">Leadership</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a class="icon-btn" href="https://github.com/RufusRJ" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                    </svg>
+                </a>
+                <a class="icon-btn" href="https://www.linkedin.com/in/rufus-ebenezer-904824330" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M4.98 3.5a2.49 2.49 0 1 1 0 4.98 2.49 2.49 0 0 1 0-4.98zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.82-2.05 3.75-2.05 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.58c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94V21h-4V9z"/>
+                    </svg>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
     </header>
-    <main>
-        <section>
-            <h2>About Me</h2>
-            <p>Welcome to my portfolio website! Here you can find information about my skills, projects, and how to contact me.</p>
+
+    <main id="main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="reveal">
+                    <span class="eyebrow">
+                        <span class="eyebrow-dot" aria-hidden="true"></span>
+                        B.Tech IT (2027) · FCRIT, Vashi · CGPA 8.05/10
+                    </span>
+
+                    <h1 class="hero-title">
+                        Rufus <span class="accent">Ebenezer</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Software Engineering · Backend &amp; DevOps · Multimodal AI &amp; Computer Vision
+                    </p>
+
+                    <p class="hero-summary">
+                        Information Technology undergraduate building scalable RESTful backends, automated Jenkins CI/CD workflows, and high-precision computer vision &amp; multimodal deep learning systems. Former AI &amp; Computer Vision Intern at Aviominds Pvt. Ltd., with hands-on experience spanning PyTorch, YOLO, Flask, Laravel, Docker, Kubernetes, and AWS.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-maroon">
+                            Explore Projects
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+
+                    <div class="hero-meta-links">
+                        <a href="mailto:rufusebenezer7@gmail.com">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                <path d="m22 7-10 6L2 7"></path>
+                            </svg>
+                            rufusebenezer7@gmail.com
+                        </a>
+                        <a href="tel:+919321245391">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            +91 9321245391
+                        </a>
+                        <a href="https://github.com/RufusRJ" target="_blank" rel="noopener noreferrer">
+                            github.com/RufusRJ
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Maroon Wood Showcase Panel -->
+                <aside class="hero-card wood-surface reveal" aria-label="Verified Engineering Highlights">
+                    <div class="hero-card-header">
+                        <span class="hero-card-kicker">Verified Benchmarks</span>
+                        <span class="hero-card-badge">2023 — 2027</span>
+                    </div>
+
+                    <div class="metrics-grid">
+                        <div class="metric-tile">
+                            <div class="metric-value">99.60%</div>
+                            <div class="metric-label">Deepfake Accuracy</div>
+                            <div class="metric-note">0.9999 ROC-AUC · Tri-Modal</div>
+                        </div>
+                        <div class="metric-tile">
+                            <div class="metric-value">92.4%</div>
+                            <div class="metric-label">Aerospace mAP@50</div>
+                            <div class="metric-note">+61.1% over baseline</div>
+                        </div>
+                        <div class="metric-tile">
+                            <div class="metric-value">83.4%</div>
+                            <div class="metric-label">X-Ray Fracture Acc.</div>
+                            <div class="metric-note">1.00 Precision · 511 X-rays</div>
+                        </div>
+                        <div class="metric-tile">
+                            <div class="metric-value">8.05</div>
+                            <div class="metric-label">B.Tech IT CGPA</div>
+                            <div class="metric-note">FCRIT, Vashi · Scale / 10</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-card-footer">
+                        <div class="hero-card-footer-title">Latest Industry Experience</div>
+                        <div class="hero-card-footer-sub">
+                            AI &amp; Computer Vision Intern at <strong>Aviominds Pvt. Ltd.</strong> (Jun 2026 – Sep 2026) — Automated aircraft engine borescope defect segmentation.
+                        </div>
+                    </div>
+                </aside>
+            </div>
         </section>
-        <section>
-            <h2>Featured Projects</h2>
-            <p>Check out some of my work in the Projects section!</p>
+
+        <!-- About Section -->
+        <section class="section section-ivory" id="about">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="section-kicker">01 / Profile</span>
+                        <h2 class="section-title">Engineering Rigor Meets Creative Craft</h2>
+                    </div>
+                    <p class="section-desc">
+                        Combining backend systems, DevOps automation, and explainable AI research with creative production.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="card-white reveal">
+                        <p class="about-lead">
+                            I am Rufus Nicholas Ebenezer, a B.Tech Information Technology undergraduate (Class of 2027) at Fr. C. Rodrigues Institute of Technology (FCRIT), Vashi.
+                        </p>
+                        <p class="about-body">
+                            My work bridges scalable software engineering and applied AI research. On the systems side, I design relational databases, build RESTful backend services with Flask, Laravel, and Node.js, and automate delivery pipelines using Jenkins, Docker, Kubernetes, Linux, and AWS S3. On the AI side, I architect explainable multimodal networks and industrial computer vision pipelines that turn raw imagery, video, and audio into verifiable predictions.
+                        </p>
+
+                        <div class="pillar-list">
+                            <div class="pillar-item">
+                                <strong>Software &amp; Backend</strong>
+                                <span>Java, Python, C, SQL, RESTful APIs, Flask, Laravel, Node.js, React, MySQL, MongoDB.</span>
+                            </div>
+                            <div class="pillar-item">
+                                <strong>Multimodal AI &amp; CV</strong>
+                                <span>PyTorch, TensorFlow, YOLO instance segmentation, EfficientNet, WavLM, Grad-CAM &amp; FFT XAI.</span>
+                            </div>
+                            <div class="pillar-item">
+                                <strong>DevOps &amp; Cloud</strong>
+                                <span>Jenkins CI/CD pipelines, Docker containers, Kubernetes orchestration, AWS S3, Git &amp; Linux.</span>
+                            </div>
+                            <div class="pillar-item">
+                                <strong>Open to Roles</strong>
+                                <span>Software Engineering, AI/ML Research, Computer Vision, Data Science &amp; DevOps roles.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="creative-panel wood-surface reveal">
+                        <div>
+                            <span class="hero-card-kicker">Beyond the Terminal</span>
+                            <h3>Music Production &amp; Visual Storytelling</h3>
+                            <p>
+                                Alongside engineering, I produce music in <strong>FL Studio</strong>, edit video in <strong>Adobe Premiere Pro</strong>, and lead campus-wide productions as <strong>President of Rhythm Club, FCRIT</strong>. That blend of analytical structure and artistic discipline shapes how I design user-facing software and interactive ML interfaces.
+                            </p>
+                        </div>
+
+                        <div class="quick-facts">
+                            <div class="fact-row">
+                                <span>DEGREE</span>
+                                <strong>B.Tech in Information Technology (2027)</strong>
+                            </div>
+                            <div class="fact-row">
+                                <span>INSTITUTE</span>
+                                <strong>FCRIT, Vashi (CGPA 8.05/10)</strong>
+                            </div>
+                            <div class="fact-row">
+                                <span>SCHOOLING</span>
+                                <strong>Ryan International, Kharghar</strong>
+                            </div>
+                            <div class="fact-row">
+                                <span>LOCATION</span>
+                                <strong>Navi Mumbai / Kharghar, India</strong>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="section section-white" id="experience">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="section-kicker">02 / Industry Experience</span>
+                        <h2 class="section-title">Applied AI in Aerospace Inspection</h2>
+                    </div>
+                    <p class="section-desc">
+                        Building production-ready instance segmentation pipelines on custom aerospace borescope datasets.
+                    </p>
+                </div>
+
+                <article class="exp-card reveal">
+                    <div class="exp-left wood-surface">
+                        <div>
+                            <span class="hero-card-kicker">Internship</span>
+                            <h3 class="exp-company">Aviominds Pvt. Ltd.</h3>
+                            <p class="exp-role">Artificial Intelligence &amp; Computer Vision Intern</p>
+                            <span class="exp-duration">Jun 2026 – Sep 2026</span>
+                        </div>
+
+                        <div class="exp-stats">
+                            <div class="exp-stat">
+                                <strong>92.4%</strong>
+                                <span>Box mAP@50 (from 31.6%, +61.1%)</span>
+                            </div>
+                            <div class="exp-stat">
+                                <strong>97.7%</strong>
+                                <span>Detection Precision (87.8% F1)</span>
+                            </div>
+                            <div class="exp-stat">
+                                <strong>63.2%</strong>
+                                <span>Mask mAP@50 (+31.6% vs baseline)</span>
+                            </div>
+                            <div class="exp-stat">
+                                <strong>69.8%</strong>
+                                <span>Mask F1-Score · 74-Img Dataset</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="exp-right">
+                        <div>
+                            <ul class="exp-bullets">
+                                <li>
+                                    Engineered an end-to-end automated aircraft engine borescope inspection pipeline using <strong>YOLO-based instance segmentation</strong> to detect <code>turbine_blade</code>, <code>crack</code>, and <code>burn</code> anomalies across custom aerospace imagery.
+                                </li>
+                                <li>
+                                    Curated, preprocessed, and annotated a custom <strong>74-image multi-class borescope dataset</strong> using <strong>Roboflow</strong>, boosting bounding-box detection <strong>mAP@50 from 31.6% to 92.4% (+61.1%)</strong> with <strong>97.7% precision</strong> and <strong>87.8% F1-score</strong>.
+                                </li>
+                                <li>
+                                    Optimized model training, convergence, and inference pipelines for reliable industrial defect inspection, achieving <strong>63.2% mask segmentation mAP@50 (+31.6% over baseline)</strong> and <strong>69.8% mask F1-score</strong>.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="project-footer">
+                            <div class="tag-row">
+                                <span class="tag">YOLO</span>
+                                <span class="tag">Instance Segmentation</span>
+                                <span class="tag">Roboflow</span>
+                                <span class="tag">OpenCV</span>
+                                <span class="tag">PyTorch</span>
+                            </div>
+                            <a href="https://github.com/RufusRJ/Rolling" target="_blank" rel="noopener noreferrer" class="btn btn-maroon btn-sm">
+                                View on GitHub
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section section-linen" id="projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="section-kicker">03 / Research &amp; Engineering</span>
+                        <h2 class="section-title">Selected Projects</h2>
+                    </div>
+
+                    <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+                        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (5)</button>
+                        <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI / Computer Vision</button>
+                        <button class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack &amp; Backend</button>
+                        <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; Simulation</button>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Featured Project 1: Multimodal Deepfake Detection -->
+                    <article class="project-card featured reveal" data-category="ai fullstack">
+                        <div>
+                            <div class="project-top">
+                                <span class="project-type">Major Research Project · Multimodal AI &amp; Forensics</span>
+                                <span class="project-year">2026</span>
+                            </div>
+                            <h3 class="project-title">Multimodal Deepfake Detection System Using Adaptive Cross-Modal Attention</h3>
+                            <ul class="project-bullets">
+                                <li>
+                                    Architected a full-stack multimodal deepfake detection framework fusing spatial, temporal, and acoustic embeddings via fine-tuned <strong>EfficientNet-B4</strong> (10K images, 98.80% val accuracy), <strong>ResNet-18 + 2-layer LSTM</strong> (FaceForensics++ c23, 16-frame sequences), and <strong>WavLM Base Plus</strong> (ASVspoof/WaveFake, 16,792 utterances).
+                                </li>
+                                <li>
+                                    Implemented an <strong>Adaptive Cross-Modal Attention fusion module</strong> (<code>proj_dim=256</code>) combining tri-modal representations to achieve <strong>99.60% classification accuracy</strong>, <strong>99.59% F1-score</strong>, and <strong>0.9999 ROC-AUC</strong>.
+                                </li>
+                                <li>
+                                    Integrated multi-level forensic verification and explainability pipelines in <strong>Streamlit</strong>: <strong>Grad-CAM</strong> heatmaps, <strong>2D FFT</strong> spectral analysis, <strong>SSIM</strong>, <strong>32-interval audio-visual lip-sync</strong> logging, and <strong>SHA-256 / EXIF</strong> metadata integrity auditing.
+                                </li>
+                            </ul>
+                            <div class="project-footer">
+                                <div class="tag-row">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">PyTorch</span>
+                                    <span class="tag">EfficientNet-B4</span>
+                                    <span class="tag">ResNet-LSTM</span>
+                                    <span class="tag">WavLM</span>
+                                    <span class="tag">Streamlit</span>
+                                </div>
+                                <a href="https://github.com/RufusRJ/Major-Project" target="_blank" rel="noopener noreferrer" class="btn btn-maroon btn-sm">
+                                    GitHub Repository
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="project-metrics-panel wood-surface">
+                            <h4>Tri-Modal Architecture &amp; Scores</h4>
+                            <div class="tri-stats">
+                                <div class="tri-stat">
+                                    <strong>99.60%</strong>
+                                    <span>Accuracy</span>
+                                </div>
+                                <div class="tri-stat">
+                                    <strong>99.59%</strong>
+                                    <span>F1-Score</span>
+                                </div>
+                                <div class="tri-stat">
+                                    <strong>0.9999</strong>
+                                    <span>ROC-AUC</span>
+                                </div>
+                            </div>
+                            <div class="arch-diagram">
+                                <div class="arch-flow">
+                                    <div class="arch-step">
+                                        <span>Image · EfficientNet-B4</span>
+                                        <span>98.80% val</span>
+                                    </div>
+                                    <div class="arch-step">
+                                        <span>Video · ResNet-18 + LSTM</span>
+                                        <span>16 frames</span>
+                                    </div>
+                                    <div class="arch-step">
+                                        <span>Audio · WavLM Base Plus</span>
+                                        <span>16.8K clips</span>
+                                    </div>
+                                    <div class="arch-step">
+                                        <span>Cross-Modal Attention</span>
+                                        <span>proj_dim=256</span>
+                                    </div>
+                                    <div class="arch-step">
+                                        <span>XAI · Grad-CAM · FFT · EXIF</span>
+                                        <span>32-step sync</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Healthcare Management & Disease Prediction -->
+                    <article class="project-card reveal" data-category="ai fullstack">
+                        <div>
+                            <div class="project-top">
+                                <span class="project-type">Healthcare ML Application · Full-Stack</span>
+                                <span class="project-year">2025</span>
+                            </div>
+                            <h3 class="project-title">Healthcare Management &amp; Disease Prediction Platform</h3>
+                            <div class="inline-metrics">
+                                <span class="inline-metric">RESTful ML Inference</span>
+                                <span class="inline-metric">MySQL Relational Schema</span>
+                            </div>
+                            <ul class="project-bullets">
+                                <li>
+                                    Developed a full-stack healthcare management web application integrating a supervised clinical risk-prediction model trained on structured patient health biomarkers via <strong>RESTful APIs</strong> for real-time patient risk assessment.
+                                </li>
+                                <li>
+                                    Designed relational <strong>MySQL</strong> database schemas to manage patient records, diagnostic inputs, and prediction logs while connecting <strong>Flask</strong> inference endpoints with the <strong>Laravel</strong> web interface.
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="tag-row">
+                                <span class="tag">Python</span>
+                                <span class="tag">Scikit-learn</span>
+                                <span class="tag">Flask</span>
+                                <span class="tag">Laravel</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">REST APIs</span>
+                            </div>
+                            <a href="https://github.com/nathan12agent/miniproj.EHM-using-ML" target="_blank" rel="noopener noreferrer" class="btn btn-maroon btn-sm">
+                                GitHub Repository
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Hand Fracture Detection -->
+                    <article class="project-card reveal" data-category="ai">
+                        <div>
+                            <div class="project-top">
+                                <span class="project-type">Medical Imaging Project · Deep Learning</span>
+                                <span class="project-year">2026</span>
+                            </div>
+                            <h3 class="project-title">Automated Hand Fracture Detection from X-Rays</h3>
+                            <div class="inline-metrics">
+                                <span class="inline-metric">83.4% Test Accuracy</span>
+                                <span class="inline-metric">1.00 Precision</span>
+                                <span class="inline-metric">0.75 ROC-AUC</span>
+                                <span class="inline-metric">511 Test X-Rays</span>
+                            </div>
+                            <ul class="project-bullets">
+                                <li>
+                                    Built a supervised convolutional image-classification pipeline in <strong>TensorFlow/Keras</strong> evaluated across <strong>511 test X-ray radiographs</strong> with automated intensity normalization and spatial data augmentation.
+                                </li>
+                                <li>
+                                    Achieved <strong>83.4% test accuracy</strong>, <strong>0.75 ROC-AUC</strong>, and <strong>1.00 precision</strong>, conducting systematic confusion-matrix error analysis to diagnose sensitivity bottlenecks under a <strong>4.7:1 class imbalance</strong> (421 non-fractured vs. 90 fractured samples).
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="tag-row">
+                                <span class="tag">Python</span>
+                                <span class="tag">TensorFlow/Keras</span>
+                                <span class="tag">OpenCV</span>
+                                <span class="tag">NumPy</span>
+                            </div>
+                            <a href="https://colab.research.google.com/drive/1ZLtiGR_7gO8EiNMh6sHtCLC20N75odqD" target="_blank" rel="noopener noreferrer" class="btn btn-maroon btn-sm">
+                                Google Colab
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: FPMS (Preserved from Original Portfolio) -->
+                    <article class="project-card reveal" data-category="fullstack web">
+                        <div>
+                            <div class="project-top">
+                                <span class="project-type">Academic Full-Stack Project · FCRIT</span>
+                                <span class="project-year">2024</span>
+                            </div>
+                            <h3 class="project-title">FPMS — FCRIT Placement Management System</h3>
+                            <ul class="project-bullets">
+                                <li>
+                                    Built a centralized campus placement portal serving students, placement officers, and company representatives with role-based access control and secure authentication.
+                                </li>
+                                <li>
+                                    Implemented job postings, student registrations, application tracking, and structured <strong>MySQL</strong> records to streamline training &amp; placement cell workflows.
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="tag-row">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                            </div>
+                            <a href="https://github.com/AJCarmichael/fpms" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                GitHub Repository
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: Solar System Emulator (Preserved from Original Portfolio) -->
+                    <article class="project-card reveal" data-category="web">
+                        <div>
+                            <div class="project-top">
+                                <span class="project-type">Interactive Simulation · Personal Project</span>
+                                <span class="project-year">2023</span>
+                            </div>
+                            <h3 class="project-title">Interactive 2D Solar System Emulator</h3>
+                            <ul class="project-bullets">
+                                <li>
+                                    Developed a real-time interactive 2D planetary motion simulation using <strong>HTML5 Canvas</strong> and pure JavaScript animations for classroom demonstrations.
+                                </li>
+                                <li>
+                                    Added user controls to pause, zoom, and highlight planets while maintaining responsive scaling across screen sizes.
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="tag-row">
+                                <span class="tag">HTML5 Canvas</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <a href="https://github.com/RufusRJ/solar-system" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                GitHub Repository
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section class="section section-white" id="skills">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="section-kicker">04 / Technical Arsenal</span>
+                        <h2 class="section-title">Skills &amp; Technologies</h2>
+                    </div>
+                    <p class="section-desc">
+                        Full-stack engineering, cloud/DevOps automation, computer vision, and multimodal deep learning.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <div class="skill-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="16 18 22 12 16 6"></polyline>
+                                    <polyline points="8 6 2 12 8 18"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="skill-pill">Python</span>
+                            <span class="skill-pill">Java</span>
+                            <span class="skill-pill">C</span>
+                            <span class="skill-pill">C++</span>
+                            <span class="skill-pill">SQL</span>
+                            <span class="skill-pill">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <div class="skill-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                    <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"></path>
+                                </svg>
+                            </div>
+                            <h3>AI / ML &amp; Computer Vision</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="skill-pill">Deep Learning</span>
+                            <span class="skill-pill">Supervised Learning</span>
+                            <span class="skill-pill">Multimodal Fusion</span>
+                            <span class="skill-pill">Object Detection</span>
+                            <span class="skill-pill">Instance Segmentation</span>
+                            <span class="skill-pill">Explainable AI (Grad-CAM, FFT)</span>
+                            <span class="skill-pill">Feature Engineering</span>
+                            <span class="skill-pill">Error Analysis</span>
+                            <span class="skill-pill">Image Classification</span>
+                            <span class="skill-pill">OpenCV</span>
+                            <span class="skill-pill">YOLO</span>
+                            <span class="skill-pill">WavLM</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <div class="skill-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="3" width="7" height="7"></rect>
+                                    <rect x="14" y="3" width="7" height="7"></rect>
+                                    <rect x="14" y="14" width="7" height="7"></rect>
+                                    <rect x="3" y="14" width="7" height="7"></rect>
+                                </svg>
+                            </div>
+                            <h3>ML Libraries &amp; Frameworks</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="skill-pill">PyTorch</span>
+                            <span class="skill-pill">TensorFlow / Keras</span>
+                            <span class="skill-pill">Scikit-learn</span>
+                            <span class="skill-pill">Pandas</span>
+                            <span class="skill-pill">NumPy</span>
+                            <span class="skill-pill">LangChain</span>
+                            <span class="skill-pill">Gradio</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <div class="skill-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                                </svg>
+                            </div>
+                            <h3>Backend &amp; Web Development</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="skill-pill">Flask</span>
+                            <span class="skill-pill">Laravel</span>
+                            <span class="skill-pill">Node.js</span>
+                            <span class="skill-pill">Express.js</span>
+                            <span class="skill-pill">React</span>
+                            <span class="skill-pill">Angular</span>
+                            <span class="skill-pill">Streamlit</span>
+                            <span class="skill-pill">REST APIs</span>
+                            <span class="skill-pill">HTML5 &amp; CSS3</span>
+                            <span class="skill-pill">Bootstrap</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <div class="skill-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                                </svg>
+                            </div>
+                            <h3>DevOps, Cloud &amp; Databases</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="skill-pill">Jenkins (CI/CD)</span>
+                            <span class="skill-pill">Docker</span>
+                            <span class="skill-pill">Kubernetes</span>
+                            <span class="skill-pill">AWS (S3)</span>
+                            <span class="skill-pill">Linux</span>
+                            <span class="skill-pill">MySQL</span>
+                            <span class="skill-pill">MongoDB</span>
+                            <span class="skill-pill">Firebase</span>
+                            <span class="skill-pill">Git &amp; GitHub</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-card-head">
+                            <div class="skill-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                                </svg>
+                            </div>
+                            <h3>Tools, Platforms &amp; Creative</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="skill-pill">Roboflow</span>
+                            <span class="skill-pill">Google Colab</span>
+                            <span class="skill-pill">Prompt Engineering</span>
+                            <span class="skill-pill">FL Studio</span>
+                            <span class="skill-pill">Adobe Premiere Pro</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="section section-ivory" id="education">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="section-kicker">05 / Academic Background</span>
+                        <h2 class="section-title">Education &amp; Coursework</h2>
+                    </div>
+                </div>
+
+                <div class="edu-grid">
+                    <article class="edu-card-primary wood-surface reveal">
+                        <span class="hero-card-kicker">Undergraduate Degree</span>
+                        <h3 class="edu-degree">Bachelor of Technology in Information Technology</h3>
+                        <p class="edu-school">Fr. C. Rodrigues Institute of Technology (FCRIT), Vashi</p>
+
+                        <div class="edu-meta">
+                            <span class="edu-badge">2023 – 2027</span>
+                            <span class="edu-badge">CGPA: 8.05 / 10</span>
+                        </div>
+
+                        <div class="coursework-label">Relevant Coursework</div>
+                        <div class="coursework-tags">
+                            <span class="course-tag">Data Structures &amp; Algorithms</span>
+                            <span class="course-tag">Object-Oriented Programming</span>
+                            <span class="course-tag">Operating Systems</span>
+                            <span class="course-tag">Databases</span>
+                            <span class="course-tag">Computer Networks</span>
+                            <span class="course-tag">Machine Learning</span>
+                            <span class="course-tag">Image Processing</span>
+                            <span class="course-tag">Cloud Computing</span>
+                            <span class="course-tag">Linear Algebra</span>
+                            <span class="course-tag">Probability &amp; Statistics</span>
+                        </div>
+                    </article>
+
+                    <article class="school-card reveal">
+                        <div>
+                            <span class="section-kicker">Secondary Education</span>
+                            <h3>Ryan International School, Kharghar</h3>
+                            <p class="about-body" style="margin-bottom: 0;">
+                                Foundation in science, mathematics, and computing under CISCE boards.
+                            </p>
+                        </div>
+
+                        <div class="score-list">
+                            <div class="score-item">
+                                <div>
+                                    <strong>ISC Class XII</strong>
+                                    <span>Higher Secondary · 2023</span>
+                                </div>
+                                <span class="score-val">82%</span>
+                            </div>
+                            <div class="score-item">
+                                <div>
+                                    <strong>ICSE Class X</strong>
+                                    <span>Secondary School · 2021</span>
+                                </div>
+                                <span class="score-val">86.4%</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Leadership -->
+        <section class="section section-white" id="leadership">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="section-kicker">06 / Impact &amp; Community</span>
+                        <h2 class="section-title">Achievements &amp; Leadership</h2>
+                    </div>
+                    <p class="section-desc">
+                        National hackathons, technical student chapters, and campus cultural leadership.
+                    </p>
+                </div>
+
+                <div class="leadership-grid">
+                    <article class="lead-card reveal">
+                        <div class="lead-role">National Hackathon · Participant</div>
+                        <h3>Smart India Hackathon (SIH)</h3>
+                        <p>
+                            Collaborated in a multidisciplinary team to engineer and prototype a software solution addressing real-world problem statements under national-level hackathon deadlines.
+                        </p>
+                    </article>
+
+                    <article class="lead-card reveal">
+                        <div class="lead-role">Technical Leadership · FCRIT</div>
+                        <h3>Technical Deputy Head, IEEE FCRIT</h3>
+                        <p>
+                            Organized technical workshops, coding and AI initiatives, and mentored student-led engineering projects across the institute.
+                        </p>
+                    </article>
+
+                    <article class="lead-card reveal">
+                        <div class="lead-role">Cultural Leadership · FCRIT</div>
+                        <h3>President, Rhythm Club, FCRIT</h3>
+                        <p>
+                            Led event planning, cross-team coordination, and campus-wide program execution, bringing creative music and live production initiatives to life.
+                        </p>
+                    </article>
+                </div>
+            </div>
         </section>
     </main>
-    <footer>
-        <p>&copy; 2023 My Portfolio</p>
+
+    <!-- Contact & Footer -->
+    <footer class="contact-section wood-surface" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="reveal">
+                    <span class="hero-card-kicker">07 / Let's Connect</span>
+                    <h2 class="contact-title">Open to Software Engineering, AI/ML &amp; DevOps Opportunities.</h2>
+                    <p class="contact-desc">
+                        Whether you're hiring for engineering internships, collaborating on multimodal AI or computer vision research, or building scalable backend products — let's talk.
+                    </p>
+                    <div class="hero-cta" style="margin-bottom: 0;">
+                        <a href="mailto:rufusebenezer7@gmail.com" class="btn btn-brass">Email Me Directly</a>
+                        <a href="https://www.linkedin.com/in/rufus-ebenezer-904824330" target="_blank" rel="noopener noreferrer" class="btn btn-brass">Connect on LinkedIn</a>
+                    </div>
+                </div>
+
+                <div class="contact-cards reveal">
+                    <div class="contact-card">
+                        <div>
+                            <div class="contact-card-label">Email</div>
+                            <div class="contact-card-value">rufusebenezer7@gmail.com</div>
+                        </div>
+                        <div class="contact-card-actions">
+                            <a class="copy-btn" href="mailto:rufusebenezer7@gmail.com">Send Mail</a>
+                            <button class="copy-btn" type="button" data-copy="rufusebenezer7@gmail.com">Copy</button>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div>
+                            <div class="contact-card-label">Phone</div>
+                            <div class="contact-card-value">+91 9321245391</div>
+                        </div>
+                        <div class="contact-card-actions">
+                            <a class="copy-btn" href="tel:+919321245391">Call</a>
+                            <button class="copy-btn" type="button" data-copy="+91 9321245391">Copy</button>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div>
+                            <div class="contact-card-label">GitHub</div>
+                            <div class="contact-card-value">github.com/RufusRJ</div>
+                        </div>
+                        <div class="contact-card-actions">
+                            <a class="copy-btn" href="https://github.com/RufusRJ" target="_blank" rel="noopener noreferrer">Visit Profile</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div>
+                            <div class="contact-card-label">LinkedIn</div>
+                            <div class="contact-card-value">rufus-ebenezer-904824330</div>
+                        </div>
+                        <div class="contact-card-actions">
+                            <a class="copy-btn" href="https://www.linkedin.com/in/rufus-ebenezer-904824330" target="_blank" rel="noopener noreferrer">Visit Profile</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Rufus Nicholas Ebenezer. All rights reserved.</span>
+                <div class="footer-socials">
+                    <a href="https://github.com/RufusRJ" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/rufus-ebenezer-904824330" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://x.com/RufusRJ2" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+                </div>
+            </div>
+        </div>
     </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
     <script src="js/scripts.js"></script>
 </body>
 </html>
